@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Place You Wish You'd Had — Autism Moms Club</title>
+<style>
+  :root{
+    --ink:#221f1c;
+    --ink-soft:#5a534b;
+    --paper:#f7f2ea;
+    --paper-warm:#efe6d7;
+    --line:#e2d8c8;
+    --rose:#bf554c;
+    --rose-deep:#94382f;
+    --gold:#c79a44;
+    --sage:#6d7b60;
+    --night:#2a2320;
+    --night-soft:#b7aca2;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:920px;margin:0 auto;}
+
+  .act-dark{background:var(--night);color:#eef0f1;padding:96px 24px 104px;}
+  .kicker{font-family:"Helvetica Neue",Arial,sans-serif;text-transform:uppercase;
+    letter-spacing:.32em;font-size:11px;font-weight:600;color:var(--gold);margin:0 0 26px;}
+  .open-line{font-size:clamp(30px,4.6vw,46px);line-height:1.24;font-weight:400;
+    letter-spacing:-.015em;margin:0 0 32px;max-width:22ch;}
+  .act-dark p{font-size:20px;color:var(--night-soft);max-width:80ch;margin:0 0 22px;}
+  .act-dark p em{color:#eef0f1;font-style:italic;}
+
+  .act-break{background:linear-gradient(180deg,var(--night) 0%,#4a3b30 24%,var(--paper-warm) 62%,var(--paper) 100%);
+    padding:92px 24px 80px;text-align:center;}
+  .act-break .halo{font-family:"Helvetica Neue",Arial,sans-serif;text-transform:uppercase;
+    letter-spacing:.3em;font-size:11px;font-weight:600;color:var(--gold);margin:0 0 24px;}
+  .act-break .moment{font-size:clamp(32px,5.4vw,54px);line-height:1.14;font-weight:400;
+    letter-spacing:-.02em;margin:0 auto 28px;max-width:20ch;color:var(--ink);}
+  .act-break .moment em{font-style:italic;color:var(--rose-deep);}
+  .act-break p{font-size:20px;color:var(--ink-soft);max-width:68ch;margin:0 auto 18px;}
+
+  .act{padding:76px 24px;}
+  .act.alt{background:var(--paper-warm);}
+  h2{font-size:clamp(28px,4vw,38px);font-weight:400;letter-spacing:-.015em;margin:0 0 20px;line-height:1.12;}
+  h2 em{font-style:italic;color:var(--rose-deep);}
+  .lead{font-size:22px;color:var(--ink-soft);max-width:78ch;margin:0 0 12px;}
+  p{margin:0 0 20px;max-width:82ch;font-size:19px;}
+  .soft{color:var(--ink-soft);}
+  strong{font-weight:600;}
+  .pull{font-size:clamp(26px,4.5vw,38px);line-height:1.28;font-style:italic;
+    color:var(--rose-deep);margin:38px 0;max-width:26ch;font-weight:400;}
+
+  .divider{display:flex;align-items:center;gap:16px;margin:8px 0 34px;}
+  .divider::before,.divider::after{content:"";height:1px;background:var(--line);flex:1;}
+  .divider span{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--rose);font-weight:600;}
+
+  .hands{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:30px 0;
+    border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;}
+  .hand{padding:26px 28px;}
+  .hand + .hand{border-left:1px solid var(--line);}
+  .hand h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.16em;
+    text-transform:uppercase;margin:0 0 10px;font-weight:700;}
+  .hand.k h3{color:var(--sage);}
+  .hand.l h3{color:var(--rose);}
+  .hand .who{font-size:19px;margin:0 0 8px;font-weight:600;}
+  .hand p{font-size:16px;margin:0;color:var(--ink-soft);}
+  @media(max-width:620px){.hands{grid-template-columns:1fr;}
+    .hand + .hand{border-left:none;border-top:1px solid var(--line);}}
+
+  .club{margin:26px 0 6px;}
+  .club .row{display:flex;gap:18px;padding:16px 0;border-top:1px solid var(--line);}
+  .club .row:last-child{border-bottom:1px solid var(--line);}
+  .club .dot{flex:0 0 8px;height:8px;margin-top:12px;border-radius:50%;background:var(--rose);}
+  .club h4{margin:0 0 3px;font-size:19px;font-weight:600;}
+  .club p{margin:0;font-size:16px;color:var(--ink-soft);}
+
+  .bot{margin:32px 0;padding:28px 30px;background:#fff;border:1px solid var(--line);border-radius:6px;}
+  .bot h3{margin:0 0 4px;font-size:22px;font-weight:400;}
+  .bot .sub{margin:0 0 18px;color:var(--ink-soft);font-size:16px;}
+  .chat{display:flex;flex-direction:column;gap:10px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:14px;}
+  .bubble{padding:11px 15px;border-radius:15px;max-width:84%;line-height:1.45;}
+  .bubble.you{align-self:flex-end;background:var(--rose);color:#fff;border-bottom-right-radius:4px;}
+  .bubble.site{align-self:flex-start;background:var(--paper-warm);color:var(--ink);border-bottom-left-radius:4px;}
+  .bot .note{margin:16px 0 0;font-size:14px;color:var(--ink-soft);font-family:"Helvetica Neue",Arial,sans-serif;}
+
+  .steps{margin:24px 0 6px;}
+  .step{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);}
+  .step:last-child{border-bottom:1px solid var(--line);}
+  .step .n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--rose);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-family:"Helvetica Neue",Arial,sans-serif;font-size:14px;font-weight:700;}
+  .step h4{margin:3px 0 3px;font-size:18px;font-weight:600;}
+  .step p{margin:0;font-size:16px;color:var(--ink-soft);}
+
+  .safe{margin:34px 0 0;padding:22px 26px;border-left:3px solid var(--sage);background:var(--paper-warm);border-radius:2px;}
+  .safe h3{margin:0 0 6px;font-size:16px;color:var(--sage);font-family:"Helvetica Neue",Arial,sans-serif;letter-spacing:.04em;font-weight:700;text-transform:uppercase;}
+  .safe p{margin:0;font-size:15px;color:var(--ink-soft);}
+
+  /* growth ladder */
+  .ladder{margin:30px 0 6px;counter-reset:st;}
+  .rung{position:relative;padding:22px 0 22px 74px;border-top:1px solid var(--line);}
+  .rung:last-child{border-bottom:1px solid var(--line);}
+  .rung::before{
+    counter-increment:st;content:counter(st,decimal-leading-zero);
+    position:absolute;left:0;top:22px;font-family:"Helvetica Neue",Arial,sans-serif;
+    font-size:20px;font-weight:700;color:var(--gold);letter-spacing:.02em;
+  }
+  .rung .stage{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--rose);font-weight:700;margin:0 0 5px;}
+  .rung h4{margin:0 0 5px;font-size:21px;font-weight:600;}
+  .rung p{margin:0;font-size:17px;color:var(--ink-soft);max-width:70ch;}
+  .proctor{margin:30px 0 0;padding:22px 26px;background:var(--night);color:#eef0f1;border-radius:6px;}
+  .proctor p{margin:0;font-size:17px;color:#e6e0d7;max-width:76ch;}
+  .proctor strong{color:#fff;}
+
+  .close{background:var(--night);color:#eef0f1;padding:72px 24px;text-align:center;}
+  .close .big{font-size:clamp(28px,5vw,44px);line-height:1.16;font-weight:400;max-width:24ch;margin:0 auto 24px;letter-spacing:-.015em;}
+  .close .big em{font-style:italic;color:var(--gold);}
+  .close p{color:var(--night-soft);font-size:20px;max-width:64ch;margin:0 auto;}
+  .close .from{margin-top:26px;font-size:17px;color:#eef0f1;}
+
+  .footer{max-width:920px;margin:0 auto;padding:26px 24px 44px;
+    font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;color:#9a9186;line-height:1.6;}
+</style>
+</head>
+<body>
+
+<section class="act-dark">
+  <div class="wrap">
+    <p class="kicker">For Lisa</p>
+    <p class="open-line">You know better than anyone what it's like to search for answers and keep coming up empty.</p>
+    <p>Your daughter was four and had a handful of words — <em>bar</em> for a granola bar, <em>mama,</em> and not much else. You'd done the tests and the appointments, and mostly collected opinions instead of answers.</p>
+    <p>And you know the late nights, too — scrolling Instagram for one more therapy to try, reading through Facebook groups looking for a mom who'd actually been where you were. So many moms are doing exactly that right now, sure they're the only one.</p>
+  </div>
+  </div>
+</section>
+
+<section class="act-break">
+  <p class="halo">Then it clicked</p>
+  <p class="moment">She talked all day — and <em>kept going all night.</em></p>
+  <p>One $200 call with Kyle gave you more to work with than every specialist combined: twenty things to try, and a real reason to be hopeful. Hopeful enough that you bought a motorhome and drove 24 hours to Lake Charles for the intensive.</p>
+  <p>Your little girl who'd had a handful of words talked all day long — and you couldn't get her to stop that night. That's the moment this is all about.</p>
+</section>
+
+<section class="act">
+  <div class="wrap">
+    <h2>There's a mom out there tonight<br>right where you started.</h2>
+    <p class="lead">Same worry, same quiet house, phone lit up as she scrolls Instagram and Facebook groups for anything that might help — with no idea that what worked for your daughter even exists.</p>
+    <p>She doesn't need another brochure or a stranger's advice. She needs to find <strong>you</strong> — a mom who's been through it and come out the other side. And a place that feels like it was built by someone who gets it.</p>
+    <p class="pull">Let's give her that place.</p>
+    <p>The Autism Moms Club is exactly that: a home base for moms, by moms — all things autism, in one trusted place. And it should be led by the person whose story makes other moms believe it's possible. That's you.</p>
+  </div>
+</section>
+
+<section class="act alt">
+  <div class="wrap">
+    <div class="divider"><span>How it fits together</span></div>
+    <div class="hands">
+      <div class="hand k">
+        <h3>The Clinical Side</h3>
+        <p class="who">Dr. Kyle</p>
+        <p>The therapy, the methodology, the results. He's the one who gets kids talking. That work — and its credibility — stays his.</p>
+      </div>
+      <div class="hand l">
+        <h3>The Community Side</h3>
+        <p class="who">Lisa &amp; Zach</p>
+        <p>The movement for parents. The voice moms trust, the place they come to, the story that gives them hope. That's yours to own and lead.</p>
+      </div>
+    </div>
+    <p class="soft">Kyle is the face of the therapy. But he doesn't live the 2 a.m. reality of raising a special-needs child. You do — and you've spent a career building communities and moving audiences, right up through running Bob Proctor's company as COO. A mom who lived it, and a builder who can turn it into a movement. That's the role.</p>
+  </div>
+</section>
+
+<section class="act">
+  <div class="wrap">
+    <h2>What the club <em>is</em></h2>
+    <p class="lead">Already built and live at autismmoms.club — a real foundation, ready for you to make your own.</p>
+    <div class="club">
+      <div class="row"><div class="dot"></div><div><h4>The toolkit</h4><p>Recipes, routines, sensory, communication, school — the real-life stuff moms search for at midnight.</p></div></div>
+      <div class="row"><div class="dot"></div><div><h4>The Wall &amp; "Share a Win"</h4><p>Where moms post the victories nobody else understands — a first word, a first full night's sleep.</p></div></div>
+      <div class="row"><div class="dot"></div><div><h4>Your story, front and center</h4><p>The reason a scared mom stays on the page: someone who's been exactly where she is.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="act alt">
+  <div class="wrap">
+    <div class="bot">
+      <h3>And you'll never touch a line of code.</h3>
+      <p class="sub">You shape the whole site just by chatting with it — like texting a teammate. You describe what you want, it builds it.</p>
+      <div class="chat">
+        <div class="bubble you">Add a page called "Sleep" with three tips for kids who fight bedtime.</div>
+        <div class="bubble site">Done — added a Sleep page and put it in the menu. Want it featured on the homepage too?</div>
+        <div class="bubble you">Yes. And change the homepage line to "You're not doing this alone."</div>
+        <div class="bubble site">Updated and live. Homepage now reads "You're not doing this alone."</div>
+      </div>
+      <p class="note">That's the whole workflow. The heavy lifting is front-loaded — after the first stretch it's light, occasional updates. The club runs on your voice, not a developer's calendar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="act">
+  <div class="wrap">
+    <h2>Making it yours</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h4>We hand you the keys</h4><p>Full access to the site and the chat tool that runs it. We walk you through it live.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h4>You set the voice</h4><p>Decide how the club sounds and feels — what a mom finds when she arrives scared at 2 a.m. That tone is yours.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h4>You lead the movement</h4><p>Tell your story, open the doors, bring the moms in. The part you've done before — now for families like yours.</p></div></div>
+    </div>
+    <div class="safe">
+      <h3>One boundary that protects everyone</h3>
+      <p>The club is a place for parent experience and community — not medical advice. Clinical care stays with Kyle, and the site keeps its standing note that it shares mom-to-mom experience, not treatment protocols or cures. That line protects the moms, Kyle, and you. Everything else is wide open.</p>
+    </div>
+  </div>
+</section>
+
+<section class="act alt">
+  <div class="wrap">
+    <h2>Where this can go</h2>
+    <p class="lead">The website is the front door, not the whole house. It gathers the moms — and once they're gathered, this can grow into something much bigger.</p>
+    <div class="ladder">
+      <div class="rung">
+        <p class="stage">The hub</p>
+        <h4>The online home base</h4>
+        <p>The club as the trusted first stop — resources, real wins, and a community moms actually come back to. Where the audience is built.</p>
+      </div>
+      <div class="rung">
+        <p class="stage">Together, live</p>
+        <h4>Local meetups &amp; virtual gatherings</h4>
+        <p>Small in-person and online circles where moms who found each other online finally sit in the same room. The first taste of a real community.</p>
+      </div>
+      <div class="rung">
+        <p class="stage">Deeper</p>
+        <h4>Retreats</h4>
+        <p>Weekend retreats for parents to reset, learn, and connect — the kind of immersive experience that turns members into lifelong advocates.</p>
+      </div>
+      <div class="rung">
+        <p class="stage">At scale</p>
+        <h4>A national conference</h4>
+        <p>An annual gathering that becomes the event for this community — hundreds, then thousands of families, speakers, and hope under one roof.</p>
+      </div>
+      <div class="rung">
+        <p class="stage">Beyond</p>
+        <h4>Advocacy &amp; a movement</h4>
+        <p>A national voice for these families — raising awareness, shifting the conversation, and standing for parents who've felt unheard for too long.</p>
+      </div>
+    </div>
+    <div class="proctor">
+      <p>You've built this exact ladder before — audience to live events to a global community to a real movement. <strong>The Autism Moms Club is the same playbook, pointed at the families who need it most.</strong></p>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <p class="big">You found what worked. <em>Now you get to help other moms find it too.</em></p>
+  <p>Nobody can tell this story the way you can — which is exactly why the club is yours to lead. We're glad you're in.</p>
+</section>
+
+<div class="footer">
+  Autism Moms Club · A community initiative under NSH-Home. Shares parent experiences and is not medical advice.<br>
+  Prepared for Lisa &amp; Zach · 2026
+</div>
+
+</body>
+</html>
